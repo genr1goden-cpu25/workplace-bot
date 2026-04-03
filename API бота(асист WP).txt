@@ -1,0 +1,6 @@
+8752173847:AAEHMpQPMOGkMXM7ith2tjOH7PIuTZtvLR8
+
+Запуск:
+cd C:\Users\Alexc\Desktop\workplace_bot
+venv\Scripts\activate
+python bot.py
